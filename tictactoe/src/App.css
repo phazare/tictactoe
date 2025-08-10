@@ -1,0 +1,85 @@
+#root {
+  margin: 0 auto;
+  width: 500px;
+  text-align: center;
+  background: #000000;
+  color: #ffffff;
+  padding: 30px;
+  border-radius: 10px
+}
+
+.m-0 {
+  margin: 0;
+}
+
+.background-blur {
+  position: fixed;
+  /* or absolute, depends on your layout */
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image: url('./assets/tictactoe.jpg');
+  filter: blur(5px);
+  background-position: center;
+  z-index: -1;
+  /* behind content */
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+.board {
+  display: inline-block;
+}
+
+
+.name-container {
+  display: flex;
+  justify-content: center;
+  align-items: anchor-center;
+}
+
+.icons {
+  margin: 10px;
+  cursor: pointer;
+  color: green;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.symbols {
+  font-size: 22px;
+  margin-right: 10px;
+  color: yellow;
+}
+
+.names {
+  padding: 5px 15px;
+}
+
+.names-text {
+  color: darkorange;
+  font-weight: 700;
+  font-size: 16px;
+
+}
+
+.names.active {
+  border: 1px solid black;
+}
+
+.name-input {
+  width: 100px;
+  margin: 0 5px;
+}
+
+.reset-btn {
+  float: right;
+  margin-top: 10px;
+}
