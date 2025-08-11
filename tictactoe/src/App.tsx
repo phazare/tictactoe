@@ -10,7 +10,8 @@ function App() {
     setActiveSymbol(data)
   };
   function winnerFound(data: any) {
-    setWinnersymbol(data)
+    setWinnersymbol(data);
+    setActiveSymbol('X');
   }
   return (
     <>
